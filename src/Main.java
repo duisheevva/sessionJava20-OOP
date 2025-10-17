@@ -41,6 +41,7 @@ public class Main {
         group2.groupName ="Java 20";
         group2.startDate = LocalDate.of(2025,9,8);
         group2.mentor = "Aizat";
+        System.out.println("Test git");
 
 
         Group[] groups = {group1,group2};
